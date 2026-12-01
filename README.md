@@ -40,8 +40,6 @@ These are the top 30 missing features, and most wanted by the community:
 | 29   | Money / currency types                                  | Missing — money-rails                                                       |
 | 30   | Geospatial support (PostGIS)                            | Missing — separate adapter gem                                              |
 
----
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
